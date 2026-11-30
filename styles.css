@@ -1,0 +1,43 @@
+ body {
+    margin:0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: .5vw;
+    background-color: #252525;
+}
+
+.nav-links{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    padding-right: 15px;
+    vertical-align: center;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #969696;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.nav-links a:hover 
+.nav-links a:active{
+    color: #60c82f;
+}
+
+.logo{
+    text-decoration: none;
+    font-size: 25px;
+    padding: 15px;
+    padding-bottom: 10px;
+    color: #60c82f;
+    font-weight: 900;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
