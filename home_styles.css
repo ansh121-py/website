@@ -1,0 +1,48 @@
+:root{
+    --primary-color : #1fb622;
+    --primary-contrast : #eeeeee;
+    --background-color : #060606;
+}
+body{
+    background-color: var(--background-color);
+    margin: 0;
+}
+
+.home-main{   
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+}
+
+.home-main h1{     
+    margin: 0;
+    margin-top: 50px;
+    font-size: 250px;
+    color: var(--primary-color);
+    font-weight: 800;   
+    line-height: 0.92;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    user-select: none;
+}
+    
+.home-main-highlight{
+    color: 	var(--primary-contrast);
+}    
+
+.home-main p{
+    color: 	var(--primary-contrast);   
+    margin:0; 
+    font-weight: 200;
+}    
+
+.home-main button{     
+    border: none;
+    border-radius: 5%;
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    padding: 5px;
+    font-size: 25px;
+    margin-top: 40px;
+    margin-left: 20px;
+}

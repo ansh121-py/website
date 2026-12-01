@@ -1,3 +1,5 @@
+// Simple Node.js server to Host the files
+
 // Add the required library
 // Define Constants 
 const http = require("http");
