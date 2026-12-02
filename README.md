@@ -1,4 +1,32 @@
-# Ansh Mistry
-## Personal Website
+# Ansh Mistry - Personal Website
+## My website that has all about me
 
-This is my personal website as the main content of my domain  [mistrystudio.me](https://mistrystudio.me)
+Check it out [live](https://prod.mistrystudio.me)
+
+
+### Tech Stack
+- html
+- css
+- js
+- node(for serving)
+
+### Host it on your device 
+
+1. Clone the Repo 
+```
+git clone link
+```
+
+2. Navigate into the directory
+```
+cd website
+```
+
+3. Start the node server
+```
+node server.js
+```
+
+### Requires Node.js runtime for the Server.
+
+Built by Mistry
