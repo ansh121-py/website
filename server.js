@@ -66,7 +66,7 @@ http.createServer((req, res) => {
             "content-Type" : MIME[ext] || "application/oclet-stream",
             "cache-control" : "no-store"
         });
-
+        
         res.end(data);
     });
 }).listen(PORT, "127.0.0.1", () => {
